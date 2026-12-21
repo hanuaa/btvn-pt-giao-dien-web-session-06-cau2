@@ -1,8 +1,9 @@
+Mức giả lập mạng chậm: Slow 4G 
 | Bản | Phông của h1 / đoạn văn / câu thơ | Số tệp phông | CSS của Google tải trước hay sau style.css |
 |---|---|---|---|
 | ban-link | h1: Merriweather, Georgia, serif / đoạn văn: Source Sans 3, Arial / câu thơ: Source Sans 3, Arial| 6 | trước style.css |
 | ban-import | h1: Merriweather, Georgi, serif / đoạn văn: Source Sans 3, Arial / câu thơ: Source Sans 3, Arial | 6 | sau style.css |
-| ban-import-sau | h1: Merriweather, Georgia, serif / đoạn văn: Source Sans 3, Arial / câu thơ: Source Sans 3, Arial, sans-serif  | không có | sau stlyle.css
+| ban-import-sau | h1: Merriweather, Georgia, serif / đoạn văn: Source Sans 3, Arial / câu thơ: Source Sans 3, Arial, sans-serif  | không có | không tải: import nằm sau quy tắc khác nên bị bỏ qua 
 | ban-moi-kieu | h1: Merriweather, Georgia, serif / đoạn văn: Merriweather, Georgia, Serif / câu thơ: Source Sans 3 , Arial, sans-serif | 9 | trước style.css |
 
 Câu 2: đo mạng 
